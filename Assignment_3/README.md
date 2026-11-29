@@ -96,5 +96,6 @@ Budget Calculator
 Project: FinSlayy
 Course: Web Application Development
 Assignment: Assignment 3
-Group Leader: Laiba Iftikhar
-Group Member: Fajar Naeem
+GITHUB Repositories:
+Fajar Naeem:https://github.com/FajarNaeem01/WAD-CS324-Web-Application-Development.git
+Laiba Iftikhar:https://github.com/Laiba246/WAD-CS324/blob/main/README.md
