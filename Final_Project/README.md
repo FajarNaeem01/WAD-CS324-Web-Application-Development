@@ -160,3 +160,10 @@ The app keeps its existing local browser profile cache only as a display conveni
 3. Log out and back in as A; verify A's records remain.
 4. While authenticated as B, try requesting or modifying a record ID copied from A. The scoped lookup should return `404` and must not expose or modify A's record.
 5. Repeat for conversations and AI requests. Gemini context is loaded only through the authenticated user's `userId`.
+Deployment Link:
+
+GitHub: (Fajar)https://fajarnaeem01.github.io/WAD-CS324-Web-Application-Development/
+(Laiba) https://laiba246.github.io/WAD-CS324/
+
+Vercel: (Fajar) https://wad-cs324-web-application-developme.vercel.app/
+(Laiba) https://wad-cs324-web-application-developme.vercel.app
